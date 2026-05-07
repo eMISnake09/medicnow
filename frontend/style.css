@@ -1,44 +1,92 @@
 body {
   margin: 0;
-  font-family: Arial;
+  font-family: Arial, sans-serif;
   background: #f1f5f9;
 }
 
+/* NAV */
 nav {
   background: #0f172a;
   color: white;
-  padding: 15px;
+  padding: 15px 25px;
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#user-info {
+  margin-left: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* HERO */
 .hero {
-  text-align: center;
-  padding: 40px;
-  background: #2563eb;
+  background: linear-gradient(135deg, #2563eb, #1e3a8a);
   color: white;
+  text-align: center;
+  padding: 50px 20px;
 }
 
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* SEARCH */
+.search {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+
+.search input {
+  width: 60%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+/* PRODUCTOS */
 .productos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  padding: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
+  padding: 20px;
 }
 
 .card {
   background: white;
-  border-radius: 10px;
+  border-radius: 15px;
   overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
 }
 
 .card img {
   width: 100%;
-  height: 180px;
+  height: 160px;
+  object-fit: cover;
 }
 
 .card-content {
-  padding: 10px;
+  padding: 15px;
+}
+
+.price {
+  color: #2563eb;
+  font-weight: bold;
+  margin: 5px 0;
 }
 
 button {
@@ -47,25 +95,50 @@ button {
   background: #2563eb;
   color: white;
   border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
+button:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
+
+/* BADGES */
+.badge {
+  background: #16a34a;
+  color: white;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 10px;
+  position: absolute;
+  margin: 10px;
+}
+
+/* CART */
 .cart-modal {
   position: fixed;
   right: -400px;
   top: 0;
-  width: 300px;
+  width: 320px;
   height: 100%;
   background: white;
-  transition: 0.3s;
+  box-shadow: -5px 0 20px rgba(0,0,0,0.2);
+  transition: 0.4s;
   padding: 20px;
+  overflow-y: auto;
 }
 
 .cart-modal.active {
   right: 0;
 }
 
+/* LOGIN */
 input {
   width: 100%;
   padding: 10px;
-  margin: 5px 0;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
 }
