@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedicNow</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">MedicNow</div>
+    <div id="user-info"></div>
+
+    <div class="cart-icon" onclick="toggleCart()">
+      🛒 (<span id="cart-count">0</span>)
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Medicamentos 24/7</h1>
+    <p>Pide rápido desde casa</p>
+  </section>
+
+  <main>
+    <section class="productos" id="productos"></section>
+  </main>
+
+  <!-- LOGIN -->
+  <div class="cart-modal" id="login-modal">
+    <h2>Login</h2>
+
+    <input id="correo" placeholder="Correo">
+    <input id="password" type="password" placeholder="Password">
+
+    <button onclick="login()">Entrar</button>
+    <button onclick="register()">Registrarse</button>
+  </div>
+
+  <!-- CARRITO -->
+  <div class="cart-modal" id="cart-modal">
+    <h2>Carrito</h2>
+
+    <div id="cart-items"></div>
+
+    <p>Total: $<span id="cart-total">0</span></p>
+
+    <button onclick="finalizarCompra()">Pagar</button>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
